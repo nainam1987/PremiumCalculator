@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PremiumCalculator", "PremiumCalculator\PremiumCalculator.csproj", "{1F24F051-5166-4CED-992A-E195A5D3425B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PremiumCalculatorTests", "PremiumCalculatorTests\PremiumCalculatorTests.csproj", "{1FABDB05-B939-495B-B5D0-C48766F8764A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F24F051-5166-4CED-992A-E195A5D3425B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F24F051-5166-4CED-992A-E195A5D3425B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F24F051-5166-4CED-992A-E195A5D3425B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F24F051-5166-4CED-992A-E195A5D3425B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1FABDB05-B939-495B-B5D0-C48766F8764A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FABDB05-B939-495B-B5D0-C48766F8764A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FABDB05-B939-495B-B5D0-C48766F8764A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FABDB05-B939-495B-B5D0-C48766F8764A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B1CEE719-4E23-471D-9BDB-7245F9D30232}
+	EndGlobalSection
+EndGlobal
